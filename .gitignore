@@ -7,3 +7,5 @@ _enintro.html
 _zhshot.html
 __pycache__/
 *.tmp
+
+custom/
