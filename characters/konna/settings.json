@@ -1,0 +1,108 @@
+{
+	"giant": {
+		"name": "KONNA",
+		"description": "A peculiar mutt with peculiar interests.\nMany quite unpleasant.\n\n-Cruel and patient\n-All losses are acceptable",
+		"congrats": "I may have gotten a little carried away... Again, again!",
+		"grades": [
+			["DIED ALONE", ">=", 10, "No one wants to die alone. Not my problem! Single some out."],
+			["TIME SUFFERING", ">=", 7200, "What's the fun if they don't have time to feel it?"],
+			["SOFT KILLS", ">=", 300, "Softly, slowly. Like puppies paws!"],
+			["FLOOR STAINED", ">=", 50, "Make a bigger mess. Someone else will clean it up."],
+			["TOTAL KILLS", ">=", 1000, "That wasn't enough. Not nearly enough."]
+		]
+	},
+	"images": {
+		"giant": "konnaSFW.png",
+		"env": "industrial.png"
+	},
+	"bug": {
+		"suffer_mul": 1.4,
+		"fits": [
+			{ "off_x": 320, "chance": 40 },
+			{ "off_x": 640, "chance": 10 }
+		]
+	},
+	"paw": {
+		"strength": 0.8,
+		"speed": [11, 3.5],
+		"stam_sway": 4,
+		"stam_sway_amount": 16,
+		"stam_loss": 0.4,
+		"stam_max": 10,
+		"stam_gain": 8,
+		"stam_press_mul": 14,
+		"stam_exhaust_gain_mul": 3.5,
+		"back_paw_y": 0.87,
+		"back_paw_x": 0.46,
+		"back_paw_shadow": false
+	},
+	"set": {
+		"ambience_url": "sfx/industrial.ogg"
+	},
+	"ego": {
+		"levels": 7,
+		"step": 2000
+	},
+	"demographics":[
+	[
+		["Men", 95],
+		["Women", 100]
+	],
+	[
+		["Admin", 10], 
+		["Tradesmen", 30],
+		["Journeymen", 100]
+	],
+	[
+		["Plant Operators", 5],
+		["Supervisors", 5],
+		["Project Managers", 5],
+		["Chemical Engineers", 5],
+		["Process Engineers", 5],
+		["Technicians", 25],
+		["Apprentices", 35],
+		["Maintenance", 25],
+		["Third-Party Consultants", 15],
+		["Welders", 25],
+		["Safety Officers", 15],
+		["Security Guards", 20],
+		["Data Entry", 10],
+		["Visitors", 10],
+		["Cleaning Crew", 100]
+	]
+	],
+	"stickers": [
+		[ 1, 38, 29, 30, 50 ],
+		[ 2, 36, 73, 42, 92 ],
+		[ 4, 19, 72, 27, 95 ],
+		[ 6, 15, 55, 16, 84 ],
+		[ 9, 23, 70, 30, 94 ],
+		[ 7, 112, 21, 104, 24 ],
+		[ 8, 130, 26, 120, 26 ],
+		[ 5, 59, 34, 54, 52 ],
+		[ 0, 20, 38, 15, 66 ],
+		[ 7, 42, 50, 38, 72 ],
+		[ 9, 79, 39, 80, 57 ],
+		[ 1, 131, 30, 126, 28 ],
+		[ 4, 25, 34, 18, 60 ],
+		[ 3, 90, 25, 83, 35 ],
+		[ 5, 134, 19, 120, 14 ],
+		[ 2, 20, 36, 14, 65 ],
+		[ 7, 51, 29, 45, 48 ],
+		[ 5, 70, 29, 62, 45 ],
+		[ 1, 45, 69, 50, 85 ],
+		[ 9, 114, 27, 108, 30 ],
+		[ 1, 86, 53, 88, 62 ],
+		[ 2, 28, 68, 33, 93 ],
+		[ 9, 60, 47, 58, 64 ],
+		[ 4, 50, 74, 54, 90 ],
+		[ 2, 19, 67, 23, 98 ],
+		[ 4, 24, 46, 24, 72 ],
+		[ 0, 18, 54, 20, 83 ],
+		[ 9, 18, 54, 18, 83 ],
+		[ 1, 14, 54, 14, 82 ],
+		[ 8, 68, 53, 70, 62 ],
+		[ 4, 119, 32, 118, 33 ],
+		[ 3, 46, 53, 45, 71 ]
+	]
+}

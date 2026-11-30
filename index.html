@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<head>
+	<title>STOMPGAME</title>
+	<style>
+		body {
+			font-family: Tahoma, sans-serif;
+			position: relative; top: 128px; max-width: 676px; margin-left: auto; margin-right: auto;
+			padding: 0px; margin-top: 0px;
+			background-image:
+				url("select/title.png"),
+				url("select/body.png"),
+				url("select/train.png"),
+				url("select/tinies1.png"),
+				url("select/tinies2.png"),
+				url("select/city.png"),
+				url("select/sky.png");
+			background-repeat: no-repeat, repeat-y, no-repeat, repeat-x, repeat-x, repeat-x, repeat-x;
+			background-color: #746e6a;
+			background-attachment: scroll, scroll, scroll, scroll, scroll, scroll;
+			animation-name: city;
+			animation-duration: 8s;
+			animation-iteration-count: infinite;
+			animation-timing-function: linear;
+			justify-content: center;
+		}
+		@keyframes city {
+			from {
+				background-position:
+					center 0px,
+					center 40px,
+					-70px 467px,
+					0px 385px,
+					0px 385px,
+					center 244px,
+					center 0px
+			}
+			to {
+				background-position:
+					center 0px,
+					center 40px,
+					100vw 467px,
+					256px 385px,
+					128px 385px,
+					center 244px,
+					center 0px
+			}
+		}
+		a h1 {
+			font-style: normal;
+			font-weight: normal;
+			font-size: 16px;
+			color: #000000;
+			line-height: 0.5;
+		}
+		a { color: #AAAAAA; text-decoration: none; display: block; padding: 0px 0 0 0; margin: 0px; }
+		a:hover { text-decoration-line: underline; text-decoration-style: dotted; }
+		.footer {
+			color: black;
+			font-size: 12px;
+			text-align: center;
+			padding-bottom: 16x;
+			padding-top: 16px;
+		}
+		.flip {
+			transform: scale(-1, 1)
+		}
+		.mikka img { position: absolute; }
+		.mikka img:last-child { display: none; }
+		.mikka a:hover img:last-child { display: block; }
+		.mikka a:hover img:first-child { display: none; }
+		.links {
+			display: flex;
+			flex-wrap: wrap;
+			padding: 0 8px 20px 8px;
+			gap: 10px 10px;
+			justify-content: center;
+		}
+		.links a { max-width: 150px; overflow: hidden; }
+		.links img { width: 150px; height: 150px; }
+		.chars {
+			justify-content: center;
+			text-align: center;
+			column-gap: 14px;
+			padding: 0 8px 0 8px;
+		}
+		.chars b {
+			position: absolute;
+			transform: translate(-50%, -2.6em);
+			color: #FFCC00;
+			text-shadow: 1px 1px 4px #BBBBBB;
+		}
+		.chars a {
+			box-shadow: 0 4px 8px 1px #00000077;
+			border-radius: 4px;
+		}
+		.chars h1 {
+			color: #555555;
+			font-weight: bold;
+			font-size: 4;
+			line-height: 1.0;
+			text-shadow: none;
+		}
+		.chars img { width: 96px; height: 96px; }
+		h2 { text-align: center; font-size: 16px; }
+		h3 { text-align: center; }
+		h3 a { text-decoration-line: underline; }
+	</style>
+</head>
+<body>
+<br><br>
+<div class="links chars">
+	<a href="game.html?folder=dowser"><img src="thumbs/dowser.png"/><h1>dowser</h1></a>
+	<a href="game.html?folder=ragna"><img src="thumbs/ragna.png"/><h1>ragna</h1></a>
+	<a href="game.html?folder=toobsPJ"><img src="thumbs/toobspj.png"/><h1>toobs</h1></a>
+	<a href="game.html?folder=toobs"><img src="thumbs/toobsflop.png"/><h1>+ flops</h1></a>
+	<a href="game.html?folder=joey"><img src="thumbs/joey.png"/><h1>joey</h1></a>
+	<a href="game.html?folder=sacchy"><img src="thumbs/sacchy.png"/><h1>sacchy</h1></a>
+	<a href="game.html?folder=pinky"><img src="thumbs/pinky.png"/><h1>pinky</h1></a>
+	<a href="game.html?folder=mikka"><img src="thumbs/mikka.png"/><h1>mikka</h1></a>
+	<a href="game.html?folder=mikkaflop"><img src="thumbs/mikkaflop.png"/><h1>+ flops</h1></a>
+	<a href="game.html?folder=konna"><img src="thumbs/konna.png"/><h1>konna</h1></a>
+<!-- customs -->
+	<a href="game.html?folder=miku"><img src="thumbs/miku.png"/><h1>miku</h1><b>new!</b></a>
+	<a href="game.html?folder=jack"><img src="thumbs/jack.png"/><h1>jack</h1><b>new!</b></a>
+	<a href="game.html?folder=eviljack"><img src="thumbs/eviljack.png"/><h1>evil jack</h1><b>new!</b></a>
+	<a href="game.html?folder=lulu_blood"><img src="thumbs/lulu_blood.png"/><h1>lulu [blood]</h1><b>new!</b></a>
+	<a href="game.html?folder=lulu_slime"><img src="thumbs/lulu_slime.png"/><h1>lulu [slime]</h1><b>new!</b></a>
+	<a href="game.html?folder=blaze"><img src="thumbs/blaze.png"/><h1>blaze</h1><b>new!</b></a>
+	<a href="game.html?folder=emma"><img src="thumbs/emma.png"/><h1>emma</h1><b>new!</b></a>
+	<a href="game.html?folder=komi"><img src="thumbs/komi.png"/><h1>komi san</h1><b>new!</b></a>
+	<a href="game.html?folder=marco"><img src="thumbs/marco.png"/><h1>marco</h1><b>new!</b></a>
+	<a href="game.html?folder=seed"><img src="thumbs/seed.png"/><h1>seed</h1><b>new!</b></a>
+	<a href="game.html?folder=teto_ant"><img src="thumbs/teto_ant.png"/><h1>teto [ant]</h1><b>new!</b></a>
+	<a href="game.html?folder=teto_humie"><img src="thumbs/teto_humie.png"/><h1>teto [humie]</h1><b>new!</b></a>
+	<a href="game.html?character=custom"><img src="thumbs/custom.png"/><h1>custom</h1></a>
+</div>
+</body>

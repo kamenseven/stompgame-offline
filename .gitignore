@@ -1,0 +1,9 @@
+﻿_hudshot.html
+_statshot.html
+_endshot*.html
+_introshot.html
+_zhintro.html
+_enintro.html
+_zhshot.html
+__pycache__/
+*.tmp
