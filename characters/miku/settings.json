@@ -565,8 +565,8 @@
 			21
 		],
 		"shadow_lattice": true,
-		"back_paw_x": 0.4,
-		"back_paw_y": 0.85,
+		"back_paw_x": 0.16,
+		"back_paw_y": 0.74,
 		"back_paw_shadow": true,
 		"stam_on": true,
 		"stam_sway": 6,
